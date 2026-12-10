@@ -5,6 +5,9 @@ conflito, o do projeto vence.
 
 ## Antes de construir
 
+- Projeto ou repo novo: seguir [`NOVO-PROJETO.md`](NOVO-PROJETO.md) do começo ao fim (onde mora, nome, topics,
+  visibilidade, CLAUDE.md, acesso). Não criar repo fora dessas regras.
+
 - Site ou app novo: antes de escrever código, pesquisar e propor arquitetura e tecnologias e
   esperar aprovação. Padrão atual de sites: [decisões 0001 e 0002](decisoes/).
 - Ambiente de projeto sempre isolado do resto da máquina (dependências locais ao projeto,

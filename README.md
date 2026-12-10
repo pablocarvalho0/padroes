@@ -16,6 +16,8 @@ Este arquivo só traz o que é específico deste projeto; em conflito, este arqu
 
 ## O que tem aqui
 
+- [`NOVO-PROJETO.md`](NOVO-PROJETO.md): **checklist obrigatório antes de criar qualquer projeto**.
+
 - [`CLAUDE-base.md`](CLAUDE-base.md): regras gerais para qualquer sessão do Claude em qualquer repo.
 - [`decisoes/`](decisoes/): uma decisão por arquivo (o que, por quê, quando, onde já vale).
 - Molde de site: [pablocarvalho0/site-template](https://github.com/pablocarvalho0/site-template).
