@@ -22,8 +22,9 @@ ele mora na org desse negócio.
 - [ ] 3 topics: **área** (`kithara`, `assintota`, `educacao`, `ita`, `pessoal`) + **status**
       (`ativo`/`arquivo`) + **tipo** (`site`, `app`, `interno`, `docs`, `bot`, `estudo`).
 - [ ] Visibilidade: público só se não houver nada sensível; `*-interno` e apps com dados = privado.
-- [ ] `CLAUDE.md` começando com:
+- [ ] `AGENTS.md` com as regras do projeto, começando com:
       `Siga as regras gerais de https://github.com/pablocarvalho0/padroes (CLAUDE-base.md e decisoes/). Em conflito, este arquivo vence.`
+- [ ] `CLAUDE.md` só com `@AGENTS.md` (mais o que for específico do Claude).
 - [ ] `README.md`: o que é, link do site (se houver), como rodar.
 - [ ] Site: começar do `pablocarvalho0/site-template` ("Use this template") e usar os workflows de
       `pablocarvalho0/workflows`. Antes de construir, propor arquitetura e esperar aprovação.

@@ -1,7 +1,7 @@
 # Regras gerais (todos os projetos)
 
-Valem em qualquer repo do Pablo. O `CLAUDE.md` do projeto pode acrescentar ou contrariar; em
-conflito, o do projeto vence.
+Valem em qualquer repo do Pablo. O `AGENTS.md` do projeto pode acrescentar ou contrariar; em
+conflito, o do projeto vence. Regras globais de IA do Pablo, que são privadas, vêm antes destas.
 
 ## Antes de construir
 
