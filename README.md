@@ -7,7 +7,7 @@ O que se aprende num projeto vira padrão aqui, e os outros projetos herdam.
 
 ## Como usar num projeto
 
-No `CLAUDE.md` de cada repo, logo no topo:
+No `AGENTS.md` de cada repo, logo no topo (o `CLAUDE.md` fica só com `@AGENTS.md`):
 
 ```md
 Siga as regras gerais de https://github.com/pablocarvalho0/padroes (CLAUDE-base.md e decisoes/).
